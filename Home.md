@@ -8,7 +8,7 @@ NoteGen 是一个基于 Tauri + ChatGPT 的免费开源笔记 App，旨在帮助
 
 如果你是 NoteGen 的新手，可以通过以下指南来快速学习如何使用 NoteGen：
 
-1. 下载与安装
+1. [下载与安装](https://github.com/codexu/note-gen/wiki/下载与安装)
 2. 如何记录？
 3. 如何写作？
 
