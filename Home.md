@@ -8,14 +8,15 @@ NoteGen 是一个基于 Tauri + ChatGPT 的免费开源笔记 App，旨在帮助
 
 如果你是 NoteGen 的新手，可以通过以下指南来快速学习如何使用 NoteGen：
 
-1. [下载与安装](https://github.com/codexu/note-gen/wiki/1.1下载与安装)
-2. 如何记录？
-  - [截图记录](https://github.com/codexu/note-gen/wiki/1.2.1截图记录)
-  - [插图记录](https://github.com/codexu/note-gen/wiki/1.2.2插图记录)
-  - [文本记录](https://github.com/codexu/note-gen/wiki/1.2.3文本记录)
-  - [剪贴板记录](https://github.com/codexu/note-gen/wiki/1.2.4剪贴板记录)
+- [下载与安装](https://github.com/codexu/note-gen/wiki/1.1下载与安装)
+- 如何记录？
+  - [创建标签](https://github.com/codexu/note-gen/wiki/1.2.1创建标签)
+  - [截图记录](https://github.com/codexu/note-gen/wiki/1.2.2截图记录)
+  - [插图记录](https://github.com/codexu/note-gen/wiki/1.2.3插图记录)
+  - [文本记录](https://github.com/codexu/note-gen/wiki/1.2.4文本记录)
+  - [剪贴板记录](https://github.com/codexu/note-gen/wiki/1.2.5剪贴板记录)
   - 链接记录（暂未实现）
-3. [如何写作？](https://github.com/codexu/note-gen/wiki/1.3如何写作？)
+- [如何写作？](https://github.com/codexu/note-gen/wiki/1.3如何写作？)
 
 ## 功能增强
 
