@@ -14,7 +14,7 @@ NoteGen 是一个基于 Tauri + ChatGPT 的免费开源笔记 App，旨在帮助
   - [截图记录](https://github.com/codexu/note-gen/wiki/1.2.2截图记录)
   - [插图记录](https://github.com/codexu/note-gen/wiki/1.2.3插图记录)
   - [文本记录](https://github.com/codexu/note-gen/wiki/1.2.4文本记录)
-  - [对话记录](https://github.com/codexu/note-gen/wiki/1.2.5剪贴板记录)
+  - [对话记录](https://github.com/codexu/note-gen/wiki/1.2.5对话记录)
   - 链接记录（暂未实现）
 - [如何写作？](https://github.com/codexu/note-gen/wiki/1.3如何写作？)
 
