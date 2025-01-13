@@ -24,13 +24,13 @@ NoteGen 在未配置 AI 和同步功能时，就已经具备了一个笔记软�
 
 ### AI
 
-1. 配置 
+1. [配置AI](https://github.com/codexu/note-gen/wiki/2.1.1配置AI) 
 2. 完成一次对话
 3. 使用 AI 将记录整理笔记
 4. 在写作中使用 AI 辅助
 
 ### 同步
 
-1. 配置
+1. [配置同步](https://github.com/codexu/note-gen/wiki/2.2.1配置同步) 
 2. 体验图床带来的便利
 3. 文档的同步与回滚
